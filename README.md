@@ -93,6 +93,12 @@ publishes the whole repo to GitHub Pages. Once live:
 - Parent dashboard: `https://<your-username>.github.io/homelife/apps/parent-dashboard/`
 - Leaderboard: `https://<your-username>.github.io/homelife/apps/leaderboard/`
 
+Live base URL (confirmed working on iPhone, 2026-11-13): `https://chompy78.github.io/homelife/`.
+Parent-facing apps live under `apps/` - `parent-dashboard`, `reward-tracker`, `reading-tracker`,
+`leaderboard`. To give a parent an iPhone install: send the links plus the family's parent code;
+they open each in Safari, then Share > Add to Home Screen. Each app installs separately and asks
+for the parent code once per app. `leaderboard` has no manifest, so it works as a bookmark only.
+
 The edge function deploys separately (via the Supabase MCP tool or `supabase
 functions deploy family-api`), not through the GitHub Pages workflow -
 redeploy it after editing `supabase/functions/family-api/index.ts`.

@@ -8,6 +8,8 @@
 - Drafted an install message for a parent: links under `https://chompy78.github.io/homelife/apps/<app>/`, the family's parent code, and the Safari > Share > Add to Home Screen steps.
 - User tested the links on an iPhone and confirmed they work.
 - Recorded the confirmed base URL and install steps in the README Deployment section.
+- Looked up every family's `parent_code` in the production `families` table (read-only `select`) at the user's request and listed them in chat. Codes are deliberately not written into the repo or docs.
+- Translated the install message, then just its four install steps, into French for a French-speaking parent.
 
 ## Files touched
 
